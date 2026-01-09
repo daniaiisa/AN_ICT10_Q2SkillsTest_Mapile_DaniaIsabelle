@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Princess Charm School</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+
+    <style>
+        body {
+            background-image: url("barbie copy.png");           
+            font-family: Snell Roundhand, cursive;
+            background-color: #ffdeeb;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+        }
+
+        nav {
+            background-color: #ff5c8a;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        nav .brand {
+            color: white;
+            font-weight: bold;
+            font-size: 1.7rem;
+            text-align: center;
+        }
+
+        nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        nav .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px 25px;
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            text-align: center;
+            color: #ba1141;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background-color: #ba1141;
+            color: white;
+            border: none;
+            border-radius: 6px;
+        }
+
+        button:hover {
+            background-color: #8a0030;
+        }
+
+        #info {
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #ff99b9;
+            display: flex;
+            justify-content: center;
+        }
+        footer {
+            text-align: center;
+            margin: 50px 0 20px;
+            color: #8a0030;
+        }
+        .brand {
+            text-align: center;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <span class="brand">School Club Information</span>
+</nav>
+
+<section>
+    <h2>₊✩‧₊˚౨ clubs ৎ˚₊✩‧₊</h2>
+
+    <label for="club">Select a club:</label> 
+    <select id="club">
+        <option value="choose">-- Choose a Club --</option> 
+        <option value="art">Art Club</option>
+        <option value="french">French Club</option>
+        <option value="business">Business Club</option>
+        <option value="robotics">Robotics Club</option>
+        <option value="theatre">Theatre Club</option>
+        <option value="journalism">Journalism Club </option>
+        <option value="philosophy">Philosophy Club</option>
+    </select>
+
+    <button py-click="information">Show Club Information</button>
+
+    <div id="info">
+        <div id="clubinfo"></div>
+    </div>
+</section>
+
+<h1>໒꒰ྀིᵔ ᵕ ᵔ ꒱ྀི১</h1>
+
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
